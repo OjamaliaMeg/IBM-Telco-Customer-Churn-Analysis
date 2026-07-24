@@ -69,7 +69,7 @@ Key features include:
 ## Technologies Used
 
 - Python
-- Jupyter Notebook
+- Google Colab (Notebook Environment)
 - Pandas
 - NumPy
 - Matplotlib
